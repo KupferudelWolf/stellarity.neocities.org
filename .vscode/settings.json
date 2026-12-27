@@ -11,10 +11,12 @@
         "css",
         "html",
         "javascript",
+        "javascriptreact",
         "json",
         "jsonc",
         "markdown",
         "typescript",
+        "typescriptreact",
         "yaml"
     ],
     "prettier.enable": false,
@@ -23,5 +25,10 @@
     },
     "files.associations": {
         "wrangler.json": "jsonc"
+    },
+    "workbench.editor.customLabels.enabled": true,
+    "workbench.editor.customLabels.patterns": {
+        "**/pages/*/{page,style}.{css,js,ts}": "${dirname} (${filename}.${extname})",
+        "**/pages/**/{page,style}.{css,js,ts}": "${dirname(1)}/${dirname} (${filename}.${extname})"
     }
 }

@@ -1,21 +1,45 @@
 {
-  "name": "neocities",
-  "version": "1.0.0",
-  "description": "My Neocities!",
-  "main": "index.js",
-  "scripts": {
-    "dev": "",
-    "build": "echo \"This is a test.\""
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/KupferudelWolf/stellarity.neocities.org.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/KupferudelWolf/stellarity.neocities.org/issues"
-  },
-  "homepage": "https://github.com/KupferudelWolf/stellarity.neocities.org#readme"
+    "name": "neocities",
+    "version": "1.0.0",
+    "description": "My Neocities!",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/KupferudelWolf/stellarity.neocities.org.git"
+    },
+    "keywords": [
+        "wolf"
+    ],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/KupferudelWolf/stellarity.neocities.org/issues"
+    },
+    "homepage": "https://stellarity.neocities.org",
+    "dependencies": {
+        "@fortawesome/fontawesome-free": "^7.3.1",
+        "@fortawesome/fontawesome-svg-core": "^7.3.1"
+    },
+    "devDependencies": {
+        "@eslint/css": "^2.0.1",
+        "@eslint/js": "^9.39.4",
+        "@fortawesome/fontawesome-common-types": "^7.3.1",
+        "@html-eslint/eslint-plugin": "^0.70.0",
+        "@stylistic/eslint-plugin": "^6.1.1",
+        "@typescript/native": "npm:typescript@^7.1.2",
+        "eslint": "^9.39.4",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-jsonc": "^3.4.2",
+        "jsx-dom": "^8.1.6",
+        "typescript": "npm:@typescript/typescript6@^6.0.2",
+        "typescript-eslint": "^8.77.0",
+        "vite": "^8.4.6"
+    }
 }
