@@ -188,6 +188,19 @@ export default [
     },
 
     {
+        files: [ '**/*.mjs' ],
+        languageOptions: {
+            sourceType: 'module',
+            globals: {
+                ...globals.node,
+            },
+        },
+        rules: {
+            '@typescript-eslint/no-require-imports': 'off',
+        },
+    },
+
+    {
         files: [ '**/*.css' ],
         plugins: {
             css,
