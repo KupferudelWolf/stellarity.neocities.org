@@ -3,6 +3,7 @@ node_modules/
 .npm
 .eslintcache
 .next
+build
 
 # Environment files.
 .env

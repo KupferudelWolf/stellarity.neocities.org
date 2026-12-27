@@ -19,7 +19,6 @@ export default [
             'build/**',
             'dist/**',
             'out/**',
-            'tsconfig.json',
         ],
     },
 
