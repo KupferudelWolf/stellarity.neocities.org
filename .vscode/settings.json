@@ -28,7 +28,7 @@
     },
     "workbench.editor.customLabels.enabled": true,
     "workbench.editor.customLabels.patterns": {
-        "**/pages/*/{page,style}.{css,js,ts}": "${dirname} (${filename}.${extname})",
-        "**/pages/**/{page,style}.{css,js,ts}": "${dirname(1)}/${dirname} (${filename}.${extname})"
+        "**/pages/*/{page,style}.{css,js,jsx,ts,tsx}": "${dirname} (${filename}.${extname})",
+        "**/pages/**/{page,style}.{css,js,jsx,ts,tsx}": "${dirname(1)}/${dirname} (${filename}.${extname})"
     }
 }

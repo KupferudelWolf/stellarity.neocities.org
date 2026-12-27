@@ -4,6 +4,7 @@ node_modules/
 .eslintcache
 .next
 
+
 # Environment files.
 .env
 .env.development.local
