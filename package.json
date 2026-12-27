@@ -1,0 +1,21 @@
+{
+  "name": "neocities",
+  "version": "1.0.0",
+  "description": "My Neocities!",
+  "main": "index.js",
+  "scripts": {
+    "dev": "",
+    "build": "echo \"This is a test.\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KupferudelWolf/stellarity.neocities.org.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KupferudelWolf/stellarity.neocities.org/issues"
+  },
+  "homepage": "https://github.com/KupferudelWolf/stellarity.neocities.org#readme"
+}
