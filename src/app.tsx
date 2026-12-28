@@ -1,3 +1,4 @@
+import './app.css';
 import Layout from './layout';
 import NotFound from './pages/404/page';
 import routes from './routes';
@@ -19,8 +20,9 @@ const render = () => {
         root.removeChild( root.lastElementChild );
     }
     const page = routes[ window.location.pathname ] ?? NotFound;
+    document.title = `${ page.title } - Avia's Domain`;
     root.append(
-        <Layout>
+        <Layout page={ page }>
             <page.Component />
         </Layout>
     );

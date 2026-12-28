@@ -2,6 +2,8 @@ import { Link } from '@/parts/link.component';
 import './style.css';
 
 export default {
+    title: 'Home',
+    className: 'home',
     Component () {
         return <>
             <h1>Home</h1>
