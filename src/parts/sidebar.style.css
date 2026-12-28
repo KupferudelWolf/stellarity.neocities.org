@@ -2,10 +2,11 @@
     width: 20cqw;
     height: 100%;
     padding: 1rem;
+    padding-right: 4rem;
     position: fixed;
     display: flex;
     flex-direction: column;
-    background-color: var(--color-neutral-20);
+    background-color: var(--color-neutral-30);
     will-change: transform;
     transform: translateX(calc(3rem - 100%));
     transition-property: transform;
@@ -13,16 +14,21 @@
     transition-timing-function: ease-in-out;
 }
 .sidebar:hover,
-.sidebar:has(.sidebar-icon:focus) {
+.sidebar:has(*:focus) {
     transform: translateX(0);
 }
 
-.sidebar .sidebar-icon {
+.sidebar .sidebar-bar {
     position: fixed;
-    width: 3rem;
-    height: 3rem;
     top: 0;
     right: 0;
+    width: 3rem;
+    height: 100%;
+    background-color: var(--color-neutral-20);
+}
+.sidebar .sidebar-icon {
+    width: 3rem;
+    height: 3rem;
     display: flex;
     align-items: center;
     justify-content: center;

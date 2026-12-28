@@ -5,11 +5,13 @@ import { Webring } from './webring.component';
 
 export const Sidebar = () => {
     return <div className="sidebar">
-        <div
-            className="sidebar-icon"
-            tabIndex={ 0 }
-        >
-            <FontAwesomeIcon icon={ faBars } />
+        <div className="sidebar-bar">
+            <div
+                className="sidebar-icon"
+                tabIndex={ 0 }
+            >
+                <FontAwesomeIcon icon={ faBars } />
+            </div>
         </div>
         <p>I miss sidebars.</p>
         <div className="spacer" />
