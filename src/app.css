@@ -215,7 +215,7 @@ article.content {
     transition-duration: 0.5s;
     transition-timing-function: ease-out;
 }
-.stella-bug:not(:hover) {
+.stella-bug:not(:hover):not(:focus) {
     transform: translateY(2cqh);
 }
 
