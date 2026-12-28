@@ -16,8 +16,8 @@
             "@/*": [
                 "./src/*"
             ],
-            "@app/*": [
-                "./src/*"
+            "@parts/*": [
+                "./src/parts/*"
             ],
         },
         "useDefineForClassFields": true,

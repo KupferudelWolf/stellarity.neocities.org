@@ -1,7 +1,21 @@
 import './app.css';
 import Layout from './layout';
 import NotFound from './pages/404/page';
-import routes from './routes';
+import routes_initial from './routes';
+
+let routes = routes_initial;
+let LayoutComponent = Layout;
+let NotFoundComponent = NotFound;
+
+import.meta.hot?.accept(
+    [ './routes', './layout', './pages/404/page' ],
+    ( [ newRoutes, newLayout, newNotFound ] ) => {
+        if ( newRoutes ) routes = newRoutes.default;
+        if ( newLayout ) LayoutComponent = newLayout.default;
+        if ( newNotFound ) NotFoundComponent = newNotFound.default;
+        render();
+    }
+);
 
 const root = document.body;
 let prev: Page | null = null;
@@ -19,12 +33,12 @@ const render = () => {
     while ( root.lastElementChild ) {
         root.removeChild( root.lastElementChild );
     }
-    const page = routes[ window.location.pathname ] ?? NotFound;
+    const page = routes[ window.location.pathname ] ?? NotFoundComponent;
     document.title = `${ page.title } - Avia's Domain`;
     root.append(
-        <Layout page={ page }>
+        <LayoutComponent page={ page }>
             <page.Component />
-        </Layout>
+        </LayoutComponent>
     );
     prev = page;
 };
