@@ -1,6 +1,5 @@
-import STELLA_PEEKING from '@/assets/stella-peeking.png';
 import clsx from 'clsx';
-import { Link } from './parts/link.component';
+import { Footer } from './parts/footer.component';
 import { Sidebar } from './parts/sidebar.component';
 
 export default function ( {
@@ -18,12 +17,7 @@ export default function ( {
             >
                 { children }
             </article>
+            <Footer />
         </div>
-        <Link
-            className="stella-bug"
-            href="/"
-        >
-            <img src={ STELLA_PEEKING } />
-        </Link>
     </>;
 }

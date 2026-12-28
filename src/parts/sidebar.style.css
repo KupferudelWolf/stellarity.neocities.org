@@ -2,23 +2,23 @@
     width: 20cqw;
     height: 100%;
     padding: 1rem;
-    position: relative;
+    position: fixed;
     display: flex;
     flex-direction: column;
-    gap: 0.5em;
-    background-color: lightgray;
+    background-color: var(--color-neutral-20);
     will-change: transform;
-    /* transform: translateX(calc(3rem - 100%)); */
+    transform: translateX(calc(3rem - 100%));
     transition-property: transform;
     transition-duration: 0.5s;
     transition-timing-function: ease-in-out;
 }
-.sidebar:hover {
+.sidebar:hover,
+.sidebar:has(.sidebar-icon:focus) {
     transform: translateX(0);
 }
 
 .sidebar .sidebar-icon {
-    position: absolute;
+    position: fixed;
     width: 3rem;
     height: 3rem;
     top: 0;
