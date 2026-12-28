@@ -25,7 +25,8 @@
     "homepage": "https://stellarity.neocities.org",
     "dependencies": {
         "@fortawesome/fontawesome-free": "^7.3.1",
-        "@fortawesome/fontawesome-svg-core": "^7.3.1"
+        "@fortawesome/fontawesome-svg-core": "^7.3.1",
+        "clsx": "^2.1.1"
     },
     "devDependencies": {
         "@eslint/css": "^2.0.1",
