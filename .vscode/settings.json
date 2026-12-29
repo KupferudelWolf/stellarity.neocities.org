@@ -15,6 +15,7 @@
         "json",
         "jsonc",
         "markdown",
+        "tailwindcss",
         "typescript",
         "typescriptreact",
         "yaml"
@@ -24,7 +25,7 @@
         "editor.defaultFormatter": "dbaeumer.vscode-eslint"
     },
     "files.associations": {
-        "wrangler.json": "jsonc"
+        "*.css": "tailwindcss"
     },
     "workbench.editor.customLabels.enabled": true,
     "workbench.editor.customLabels.patterns": {

@@ -10,10 +10,13 @@ export default function ( {
     page: Page;
 } ) {
     return <>
-        <div className="main">
+        <div className="min-h-screen w-screen">
             <Sidebar />
             <article
-                className={ clsx( 'content', page.className ) }
+                className={ clsx(
+                    'flex size-full flex-col flex-center px-12 py-6',
+                    page.className
+                ) }
             >
                 { children }
             </article>

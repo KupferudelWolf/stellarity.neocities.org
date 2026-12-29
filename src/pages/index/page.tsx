@@ -2,30 +2,12 @@ import { Link } from '@/parts/link.component';
 import { Webring } from '@/parts/webring.component';
 
 const Component = () => {
-    return <div
-        className="size-full"
-        style={ {
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            justifyContent: 'center',
-        } }>
+    return <div className="flex size-full flex-col flex-center">
         <h1>My Domain</h1>
         <p>awoo. I am just testing stuff.</p>
         <div
-            className="size-full"
-            style={ {
-                display: 'grid',
-                gridTemplateColumns: '1fr 1fr',
-                flex: '1',
-                padding: '0 10%',
-            } }>
-            <div
-                className="size-full"
-                style={ {
-                    flexDirection: 'column',
-                } }
-            >
+            className="grid size-full flex-1 grid-cols-2 gap-4 px-[10%]">
+            <div className="size-full" >
                 <h1>h1</h1>
                 <p>
                     <b>Filler text</b>
@@ -101,35 +83,20 @@ const Component = () => {
                 <h6>h6</h6>
                 <p>awoo</p>
             </div>
-            <div
-                className="flex-center"
-                style={ {
-                    flexDirection: 'column',
-                    width: '100%',
-                    height: 'fit-content',
-                } }
-            >
+            <div className="flex h-fit w-full flex-col flex-center">
                 { [
                     'neutral',
                     'primary',
                     'secondary',
                     'accent',
                 ].map( ( color ) => {
-                    return <div style={ {
-                        display: 'flex',
-                    } }>
+                    return <div className="mb-2 flex">
                         {
                             new Array( 11 ).fill( null ).map( ( _, ind ) => {
                                 const backgroundColor = `var(--color-${ color }-${ ind * 10 })`;
                                 return <div
+                                    className="flex size-8 flex-center text-xs"
                                     style={ {
-                                        display: 'flex',
-                                        alignItems: 'center',
-                                        justifyContent: 'center',
-                                        width: '2rem',
-                                        height: '2rem',
-                                        marginBottom: '0.5rem',
-                                        fontSize: '0.8rem',
                                         color: `contrast-color(${ backgroundColor })`,
                                         backgroundColor,
                                     } }
@@ -168,7 +135,7 @@ const Component = () => {
                 }
             </div>
         </div>
-        <div className="spacer" />
+        <div className="flex-100" />
         <Webring />
     </div>;
 };

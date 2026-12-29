@@ -7,25 +7,11 @@ const url_random = url.replace( '$1', 'random' );
 const url_next = url.replace( '$1', 'next' );
 
 export const Webring = () => {
-    return <div style={ {
-        width: '10rem',
-        fontSize: '0.75rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '0.25rem',
-        textAlign: 'center',
-    } }>
-        <p style={ {
-            width: '100%',
-        } }
-        >This site is a member of the wolfcities webring.
+    return <div className="flex w-40 flex-col gap-1 text-center text-xs">
+        <p className="w-full">
+            This site is a member of the wolfcities webring.
         </p>
-        <div style={ {
-            width: '100%',
-            display: 'flex',
-            justifyContent: 'space-evenly',
-            fontSize: '1.25rem',
-        } }>
+        <div className="flex w-full justify-evenly text-xl">
             <a
                 href={ url_previous }
                 title="Previous"

@@ -1,4 +1,4 @@
-import './app.css';
+import './styles/globals.css';
 import Layout from './layout';
 import NotFound from './pages/404/page';
 import routes_initial from './routes';

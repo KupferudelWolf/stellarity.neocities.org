@@ -29,7 +29,12 @@
         "@fortawesome/free-brands-svg-icons": "^7.3.1",
         "@fortawesome/free-regular-svg-icons": "^7.3.1",
         "@fortawesome/free-solid-svg-icons": "^7.3.1",
-        "clsx": "^2.1.1"
+        "@tailwindcss/postcss": "^4.3.5",
+        "clsx": "^2.1.1",
+        "postcss": "^8.5.35",
+        "tailwind-csstree": "^0.4.4",
+        "tailwind-merge": "^3.7.3",
+        "tailwindcss": "^4.3.5"
     },
     "devDependencies": {
         "@eslint/css": "^2.0.1",
@@ -39,6 +44,7 @@
         "@stylistic/eslint-plugin": "^6.1.1",
         "@typescript/native": "npm:typescript@^7.1.2",
         "eslint": "^9.39.4",
+        "eslint-plugin-better-tailwindcss": "^4.12.0",
         "eslint-plugin-import": "^2.32.0",
         "eslint-plugin-jsonc": "^3.4.2",
         "jsx-dom": "^8.1.6",

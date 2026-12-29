@@ -30,8 +30,7 @@
         "**/*.ts",
         "**/*.tsx",
         "**/*.d.ts",
-        "**/*.d.tsx",
-        "eslint.config.js"
+        "**/*.d.tsx"
     ],
     "exclude": [
         "build",

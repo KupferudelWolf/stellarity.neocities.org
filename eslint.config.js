@@ -2,9 +2,11 @@ import css from '@eslint/css';
 import js from '@eslint/js';
 import html from '@html-eslint/eslint-plugin';
 import stylistic from '@stylistic/eslint-plugin';
+import eslintPluginBetterTailwindcss from 'eslint-plugin-better-tailwindcss';
 import importPlugin from 'eslint-plugin-import';
 import eslintPluginJsonc from 'eslint-plugin-jsonc';
 import globals from 'globals';
+import { tailwind4 } from 'tailwind-csstree';
 import tseslint from 'typescript-eslint';
 
 /**
@@ -23,10 +25,14 @@ export default [
     },
 
     {
-        files: [ '**/*.{js,jsx,ts,tsx}' ],
+        files: [
+            '*.config.{js,ts}',
+            '**/*.{js,jsx,ts,tsx}',
+        ],
 
         ...js.configs.recommended,
         ...tseslint.config.recommended,
+        ...eslintPluginBetterTailwindcss.configs.recommended,
         ...stylistic.configs.customize( {
             indent: 4,
             semi: true,
@@ -42,9 +48,18 @@ export default [
         plugins: {
             '@stylistic': stylistic,
             'import': importPlugin,
+            'better-tailwindcss': eslintPluginBetterTailwindcss,
+            ...eslintPluginBetterTailwindcss.configs.recommended.plugins,
+        },
+
+        settings: {
+            'better-tailwindcss': {
+                entryPoint: 'src/styles/globals.css',
+            },
         },
 
         rules: {
+            ...eslintPluginBetterTailwindcss.configs.recommended.rules,
             ...tseslint.configs.strictTypeChecked.rules,
             ...stylistic.configs.customize( {
                 indent: 4,
@@ -53,6 +68,10 @@ export default [
             } ).rules,
 
             'no-case-declarations': [ 'off' ],
+
+            'better-tailwindcss/enforce-consistent-line-wrapping': [ 'warn', {
+                indent: 4,
+            } ],
 
             'import/consistent-type-specifier-style': [
                 'warn',
@@ -206,6 +225,9 @@ export default [
             css,
         },
         language: 'css/css',
+        languageOptions: {
+            customSyntax: tailwind4,
+        },
     },
 
     {
