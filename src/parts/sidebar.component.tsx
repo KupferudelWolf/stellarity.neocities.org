@@ -14,7 +14,10 @@ export const Sidebar = () => {
                 className="flex size-12 flex-center"
                 tabIndex={ 0 }
             >
-                <FontAwesomeIcon className="size-[50%]" icon={ faBars } />
+                <FontAwesomeIcon
+                    icon={ faBars }
+                    className="size-6"
+                />
             </div>
         </div>
         <p>I miss sidebars.</p>
